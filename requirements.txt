@@ -1,0 +1,14 @@
+# Core framework
+Django>=5.2,<6.1
+djangorestframework>=3.16
+
+# Authentication, filtering, and configuration used by config/settings.py
+djangorestframework-simplejwt>=5.5
+django-filter>=25.1
+python-dotenv>=1.1
+dj-database-url>=2.3
+psycopg[binary]>=3.2
+gunicorn>=23.0
+
+# Required by CustomUser.profile_picture (ImageField)
+Pillow>=11.0
